@@ -1,0 +1,348 @@
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/appsettings.Development.json
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/appsettings.json
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.exe
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.deps.json
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.runtimeconfig.json
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.runtimeconfig.dev.json
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.pdb
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.Views.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/QuizApplicationMVC.Views.pdb
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.AspNetCore.Razor.Language.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Bcl.AsyncInterfaces.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Bcl.HashCode.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.Razor.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.Workspaces.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Abstractions.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Design.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Relational.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.SqlServer.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Caching.Abstractions.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Caching.Memory.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.Abstractions.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.Binder.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.DependencyInjection.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Logging.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Logging.Abstractions.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Options.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Primitives.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.Identity.Client.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.JsonWebTokens.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Logging.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Protocols.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Tokens.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/dotnet-aspnet-codegenerator-design.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/Newtonsoft.Json.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/NuGet.Frameworks.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Collections.Immutable.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Composition.AttributedModel.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Composition.Convention.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Composition.Hosting.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Composition.Runtime.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Composition.TypedParts.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Configuration.ConfigurationManager.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Diagnostics.DiagnosticSource.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.IdentityModel.Tokens.Jwt.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Runtime.Caching.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/System.Security.Cryptography.ProtectedData.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/unix/lib/netcoreapp2.1/Microsoft.Data.SqlClient.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win/lib/netcoreapp2.1/Microsoft.Data.SqlClient.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win-arm64/native/sni.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win-x64/native/sni.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win-x86/native/sni.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/unix/lib/netcoreapp2.0/System.Runtime.Caching.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win/lib/netcoreapp2.0/System.Runtime.Caching.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/bin/Debug/netcoreapp3.1/runtimes/win/lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.csproj.AssemblyReference.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.GeneratedMSBuildEditorConfig.editorconfig
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.AssemblyInfoInputs.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.AssemblyInfo.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.csproj.CoreCompileInputs.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.MvcApplicationPartsAssemblyInfo.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorAssemblyInfo.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorAssemblyInfo.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.TagHelpers.input.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.TagHelpers.output.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorCoreGenerate.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Home/Index.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Home/Privacy.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Create.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Delete.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Details.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Edit.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/GetQuestions.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Index.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Create.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Delete.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Details.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Edit.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/EvaluationResult.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Index.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/MyQuizes.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Take.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Shared/Error.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Shared/_Layout.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Shared/_ValidationScriptsPartial.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Create.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Delete.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Details.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Edit.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Index.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/Login.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/Users/QuizHistory.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/_ViewImports.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/Razor/Views/_ViewStart.cshtml.g.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorTargetAssemblyInfo.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorTargetAssemblyInfo.cs
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.Views.pdb
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/QuizApplicationMVC.StaticWebAssets.Manifest.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/QuizApplicationMVC.StaticWebAssets.Pack.cache
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.QuizApplicationMVC.Microsoft.AspNetCore.StaticWebAssets.props
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.build.QuizApplicationMVC.props
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.buildMultiTargeting.QuizApplicationMVC.props
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.buildTransitive.QuizApplicationMVC.props
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizAppl.8F70E4C9.Up2Date
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.dll
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.pdb
+D:/Sem 5/Dot Net/Project/QuizMasters-main/QuizApplicationMVC/obj/Debug/netcoreapp3.1/QuizApplicationMVC.genruntimeconfig.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/appsettings.Development.json
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/appsettings.json
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.deps.json
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.runtimeconfig.json
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.runtimeconfig.dev.json
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.pdb
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.Views.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/QuizApplicationMVC.Views.pdb
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.AspNetCore.Razor.Language.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Bcl.HashCode.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.Razor.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Design.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Caching.Memory.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Configuration.Binder.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.DependencyInjection.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Logging.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Options.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Extensions.Primitives.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.Identity.Client.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Logging.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Protocols.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.IdentityModel.Tokens.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/dotnet-aspnet-codegenerator-design.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/Newtonsoft.Json.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/NuGet.Frameworks.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Collections.Immutable.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Composition.AttributedModel.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Composition.Convention.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Composition.Hosting.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Composition.Runtime.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Composition.TypedParts.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Configuration.ConfigurationManager.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Diagnostics.DiagnosticSource.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.IdentityModel.Tokens.Jwt.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Runtime.Caching.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/System.Security.Cryptography.ProtectedData.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/unix/lib/netcoreapp2.1/Microsoft.Data.SqlClient.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win/lib/netcoreapp2.1/Microsoft.Data.SqlClient.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win-arm64/native/sni.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win-x64/native/sni.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win-x86/native/sni.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/unix/lib/netcoreapp2.0/System.Runtime.Caching.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win/lib/netcoreapp2.0/System.Runtime.Caching.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/bin/Debug/netcoreapp3.1/runtimes/win/lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.csproj.AssemblyReference.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.AssemblyInfoInputs.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.AssemblyInfo.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.csproj.CoreCompileInputs.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.MvcApplicationPartsAssemblyInfo.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorAssemblyInfo.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorAssemblyInfo.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.TagHelpers.input.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.TagHelpers.output.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorCoreGenerate.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Home/Index.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Home/Privacy.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Create.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Delete.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Details.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Edit.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/GetQuestions.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Questions/Index.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Create.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Delete.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Details.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Edit.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/EvaluationResult.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Index.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/MyQuizes.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Quiz/Take.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Shared/Error.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Shared/_Layout.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Shared/_ValidationScriptsPartial.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Create.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Delete.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Details.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Edit.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Index.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/Login.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/Users/QuizHistory.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/_ViewImports.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/Razor/Views/_ViewStart.cshtml.g.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorTargetAssemblyInfo.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.RazorTargetAssemblyInfo.cs
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.Views.pdb
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/QuizApplicationMVC.StaticWebAssets.Manifest.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/QuizApplicationMVC.StaticWebAssets.Pack.cache
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.QuizApplicationMVC.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.build.QuizApplicationMVC.props
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.buildMultiTargeting.QuizApplicationMVC.props
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/staticwebassets/msbuild.buildTransitive.QuizApplicationMVC.props
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizAppl.8F70E4C9.Up2Date
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.dll
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.pdb
+/Users/maitreypatel/Downloads/Quiz-Master-main/obj/Debug/netcoreapp3.1/QuizApplicationMVC.genruntimeconfig.cache
